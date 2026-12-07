@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.csv
+*.parquet
+data/
+.env
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+*.log
