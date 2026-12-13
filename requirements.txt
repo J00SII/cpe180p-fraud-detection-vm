@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+numpy
+pandas
+scikit-learn
+imbalanced-learn
+onnx
+onnxruntime
+skl2onnx
+joblib
+pytest
+httpx
