@@ -15,3 +15,8 @@ End-to-end MLOps inference pipeline decoupling offline Scikit-Learn preprocessin
 - **ONNX Model Size:** <= 100 MB
 - **Container Memory Cap:** <= 512 MB
 - **Sustained Throughput:** >= 15 req/s
+## Dataset Location
+
+The complete credit card fraud detection dataset is stored in the group's Google Drive under 04_Dataset.
+
+The dataset is not included in this GitHub repository because of its file size.
